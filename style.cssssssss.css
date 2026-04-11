@@ -1,0 +1,96 @@
+/* Основні налаштування сторінки */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 40px;
+    background-color: #fff;
+    color: #333;
+}
+
+/* Червоні заголовки зверху */
+.main-title {
+    color: #cc0000; /* Темно-червоний */
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.sub-title {
+    color: #cc0000;
+    font-size: 20px;
+    font-weight: normal;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+/* Чорний заголовок секції */
+.section-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+/* Контейнер для карток (сітка) */
+.card-container {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Стиль самої картки */
+.card {
+    flex: 1;
+    min-width: 400px;
+    border: 1px solid #e0e0e0;
+    padding: 25px;
+    border-radius: 4px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); /* Легка тінь */
+}
+
+/* Синій номер трамваю */
+.tram-number {
+    color: #2b5ae9;
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/* Пункти призначення */
+.destination {
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+/* Деталі маршруту */
+.route-details {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Лінія розмежування */
+hr {
+    border: 0;
+    border-top: 1px solid #eee;
+    margin: 15px 0;
+}
+
+/* Список з інформацією */
+.info-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 14px;
+}
+
+.info-list li {
+    margin-bottom: 8px;
+    position: relative;
+    padding-left: 15px;
+}
+
+/* Точки біля списку */
+.info-list li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+}

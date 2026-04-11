@@ -1,0 +1,91 @@
+/* Основні налаштування сторінки */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.4;
+    margin: 50px;
+    background-color: #ffffff;
+    color: #000000;
+}
+
+/* Зелені заголовки за твоїм запитом */
+h1 {
+    color: #008000; /* Чистий зелений колір */
+    font-size: 28px;
+    margin-bottom: 5px;
+    text-align: left;
+}
+
+h2 {
+    color: #008000;
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+/* Контейнер для списку та посилань (вирівнювання в ряд) */
+.content-container {
+    display: flex;
+    gap: 60px; /* Відстань між списком і посиланнями */
+    align-items: flex-start;
+}
+
+/* Назва групи */
+.group-label {
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+/* Налаштування багаторівневого списку */
+ol {
+    padding-left: 20px;
+}
+
+ol li {
+    margin-bottom: 10px;
+}
+
+/* Курсив для підзаголовків рейтингу */
+.rating-type {
+    font-style: italic;
+    font-weight: normal;
+}
+
+/* Вкладений список студентів */
+ol ol {
+    list-style-type: decimal;
+    margin-top: 5px;
+}
+
+ol ol li {
+    margin-bottom: 2px;
+}
+
+/* Блок посилань справа */
+.links-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 35px; /* Щоб посилання почалися трохи нижче заголовка групи */
+}
+
+.links-section a {
+    color: #4B0082; /* Темно-фіолетовий, як на скріншоті */
+    text-decoration: underline;
+    font-size: 15px;
+}
+
+.links-section a:hover {
+    color: #0000ff; /* Синій при наведенні */
+}
+
+/* Логотип кафедри внизу */
+.footer-logo {
+    margin-top: 50px;
+}
+
+.footer-logo img {
+    width: 280px; /* Розмір як на фото */
+    height: auto;
+}

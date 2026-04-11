@@ -1,0 +1,45 @@
+header {
+    text-align: center;      /* Вирівнює текст по центру */
+    padding: 20px;
+    border-bottom: none;     /* ПРИБИРАЄ червону лінію */
+}
+
+.red-text {
+    color: #ff0000;          /* Червоний колір */
+    margin: 5px 0;
+    display: block;          /* Щоб заголовки були один під одним */
+}
+
+/* Структура сторінки */
+.main-container {
+    display: flex;
+    margin-top: 20px;
+}
+
+.left-sidebar {
+    width: 250px;
+    padding: 20px;
+    border-right: 1px solid #ddd;
+    text-align: center;
+}
+
+.logo {
+    width: 150px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.right-content {
+    flex: 1;
+    padding: 20px;
+}
+
+.department-list {
+    list-style: disc;
+    line-height: 2.0;
+    font-size: 16px;
+}
+
+.department-list li {
+    margin-bottom: 5px;
+}

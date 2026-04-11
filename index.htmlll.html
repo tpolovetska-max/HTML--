@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №3</title>
+    <style>
+        /* Стилі (CSS) */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #fff;
+        }
+
+        h1, h2 {
+            text-align: left;
+            margin: 5px 0;
+        }
+
+        /* Контейнер для фото та тексту */
+        .content-flex {
+            display: flex;
+            align-items: flex-start;
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        .cat-photo {
+            width: 400px; /* Ширина фото */
+            border: 1px solid #ccc;
+        }
+
+        /* Синій колір для тексту справа */
+        .blue-description {
+            color: blue;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        /* СТИЛІ ТАБЛИЦІ (вона буде під фото) */
+        table {
+            border-collapse: collapse; /* Щоб рамки були одинарними */
+            width: 100%;
+            max-width: 900px;
+            margin-top: 20px;
+        }
+
+        table, td {
+            border: 1px solid black; /* Чорна рамка */
+        }
+
+        td {
+            padding: 12px;
+            font-size: 16px;
+        }
+
+        /* Жирний текст для першої колонки */
+        .bold-text {
+            font-weight: bold;
+            width: 300px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Лабораторна робота №3</h1>
+    <h2>Створення простої сторінки</h2>
+
+    <div class="content-flex">
+        <img src="https://cdn.create.vista.com/api/media/small/413404890/stock-photo-portrait-sitting-black-spotted-tabby-bengal-cat-looking-isolated-black" alt="Бенгальська кішка" class="cat-photo">
+
+        <div class="blue-description">
+            <p><u>Бенгальська порода котів</u> відноситься до сходу найновіших порід домашніх котів. Тому вихованця і традиційність і мисливські темпераменти диких звірів. Представники породи досягають розмірів великих свійських кішок: самці до 9 кг вагою, самки приблизно вдвічі менші. Всі котенці до кварталу. До таких тварин потрібно ставитися з особливою любов’ю як цінніше кінці можуть виростати дуже дикими. Однак, навіть цей бенгальської породи полюбить вас, ви буде відданий вам до кінця життя.</p>
+        </div>
+    </div>
+
+    <table>
+        <tr>
+            <td class="bold-text">Країна і рік походження</td>
+            <td>США, 1961 рік</td>
+        </tr>
+        <tr>
+            <td class="bold-text">Тип хутра</td>
+            <td>короткошерста</td>
+        </tr>
+        <tr>
+            <td class="bold-text">Розмір</td>
+            <td>середній</td>
+        </tr>
+        <tr>
+            <td class="bold-text">Середня тривалість життя</td>
+            <td>12-15 років</td>
+        </tr>
+    </table>
+
+</body>
+</html>

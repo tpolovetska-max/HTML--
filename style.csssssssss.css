@@ -1,0 +1,66 @@
+/* Загальні налаштування */
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    line-height: 1.5;
+    background-color: #fff;
+    color: #000;
+}
+
+/* Налаштування заголовків зверху */
+.page-title {
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+h1.page-title {
+    font-size: 28px;
+}
+
+h2.page-title {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+/* ЧЕРВОНИЙ ШРИФТ ДЛЯ КОНКРЕТНОГО ЗАГОЛОВКА */
+.red-header {
+    color: red; /* Робить текст червоним */
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+/* Налаштування для герба та тексту в один ряд */
+.content-wrapper {
+    display: flex; /* Вмикає розташування у рядок */
+    gap: 25px;     /* Відступ між картинкою та текстом */
+    align-items: flex-start; /* Вирівнювання по верхньому краю */
+}
+
+/* Розмір герба */
+.logo-side img {
+    width: 280px;  /* Приблизний розмір як на зразку */
+    height: auto;
+}
+
+/* Стилі для маркованого списку */
+.info-list {
+    margin: 0;
+    padding-left: 20px; /* Відступ для маркерів-крапок */
+    font-size: 14px;
+}
+
+.info-list li {
+    margin-bottom: 10px; /* Відступ між пунктами */
+}
+
+/* Стиль синіх посилань (Адреса та Ректор) */
+.blue-link {
+    color: blue; /* Синій колір */
+    text-decoration: underline; /* Підкреслення */
+}
+
+.blue-link:hover {
+    color: darkblue; /* Колір при наведенні курсора */
+}

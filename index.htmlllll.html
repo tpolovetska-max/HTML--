@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №3</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 50px;
+        }
+
+        h1, h2 {
+            margin: 5px 0;
+        }
+
+        /* БЛАКИТНИЙ ШРИФТ ДЛЯ ЗАГОЛОВКА */
+        .weather-title {
+            color: #00BFFF; /* Блакитний колір */
+            font-weight: bold;
+            font-size: 18px;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+
+        /* СТИЛІ ТАБЛИЦІ */
+        table {
+            border-collapse: separate;
+            border-spacing: 2px;
+            border: 1px solid #ccc;
+            width: auto;
+        }
+
+        th, td {
+            border: 1px solid #999;
+            padding: 10px 15px;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        th {
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .time-cell {
+            font-weight: bold;
+        }
+
+        /* Розмір твоїх іконок */
+        .weather-icon {
+            width: 50px; 
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Лабораторна робота №3</h1>
+    <h2>Створення простої сторінки</h2>
+
+    <p class="weather-title">Погода у Львові</p>
+
+    <table>
+        <thead>
+            <tr>
+                <th></th>
+                <th></th>
+                <th>T, °C</th>
+                <th>Атм. тиск, мм рт. ст.</th>
+                <th>Вітер, м/с</th>
+                <th>Вологість, %</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="time-cell">6:00</td>
+                <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIqig_ysqPbyWA5I5l9bjvXVDuQRUnxuLS1w&s" alt="хмарно" class="weather-icon"></td>
+                <td>+5</td>
+                <td>726</td>
+                <td>ПнЗ <br> 4</td>
+                <td>93</td>
+            </tr>
+            <tr>
+                <td class="time-cell">9:00</td>
+                <td><img src="https://st4.depositphotos.com/4320021/27590/v/1600/depositphotos_275901446-stock-illustration-realistic-sun-icon-for-weather.jpg" alt="сонячно" class="weather-icon"></td>
+                <td>+6</td>
+                <td>728</td>
+                <td>Пн <br> 5</td>
+                <td>81</td>
+            </tr>
+            <tr>
+                <td class="time-cell">12:00</td>
+                <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIqig_ysqPbyWA5I5l9bjvXVDuQRUnxuLS1w&s" alt="хмарно" class="weather-icon"></td>
+                <td>+6</td>
+                <td>729</td>
+                <td>Пн <br> 5</td>
+                <td>81</td>
+            </tr>
+            <tr>
+                <td class="time-cell">15:00</td>
+                <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIqig_ysqPbyWA5I5l9bjvXVDuQRUnxuLS1w&s" alt="хмарно" class="weather-icon"></td>
+                <td>+6</td>
+                <td>730</td>
+                <td>Пн <br> 4</td>
+                <td>93</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>

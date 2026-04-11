@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №3 - Результат</title>
+    <style>
+        /* Основні стилі для всієї сторінки */
+        body {
+            font-family: Arial, sans-serif; /* Шрифт, схожий на оригінал */
+            line-height: 1.2; /* Щільний міжрядковий інтервал */
+            margin: 40px; /* Відступи від країв екрана */
+            color: black;
+        }
+
+        /* Стилі для головних заголовків (зелений колір) */
+        h1 {
+            color: green;
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            margin-top: 0;
+        }
+
+        h2 {
+            color: green;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 25px;
+            margin-top: 0;
+        }
+
+        /* Стиль для назви групи */
+        .group-name {
+            font-weight: bold;
+            margin-bottom: 15px;
+            display: inline-block; /* Щоб посилання були на тому ж рівні */
+        }
+
+        /* Контейнер для списків та посилань для їх точного позиціонування */
+        .content-container {
+            display: flex;
+            align-items: flex-start;
+            margin-top: 5px;
+        }
+
+        /* Стилі для вкладених багаторівневих списків */
+        ol {
+            margin: 0;
+            padding-left: 20px; /* Відступ для маркерів списку */
+        }
+
+        ol ol {
+            padding-left: 30px; /* Додатковий відступ для внутрішнього списку */
+            list-style-type: decimal; /* Десяткові номери (1, 2, 3) */
+        }
+
+        /* Курсив для заголовків рейтингів */
+        .rating-header {
+            font-style: italic;
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        /* Стилі для блоку посилань справа */
+        .links-block {
+            margin-left: 50px; /* Відступ списку від посилань */
+            display: flex;
+            flex-direction: column; /* Посилання одне під одним */
+            gap: 10px; /* Відступ між посиланнями */
+            padding-top: 5px; /* Вирівнювання по верхньому краю списку */
+        }
+
+        /* Стилі для самих посилань */
+        .links-block a {
+            color: purple; /* Фіолетовий колір відвідуваних посилань */
+            text-decoration: underline; /* Підкреслення */
+            font-size: 14px;
+        }
+
+        /* Колір для активних/невізитованих посилань (як на фото) */
+        .links-block a:link {
+            color: purple;
+        }
+
+        /* Стилі для логотипу внизу */
+        .logo-container {
+            margin-top: 40px; /* Відступ від списку до лого */
+            text-align: left;
+        }
+
+        .logo-container img {
+            max-width: 250px; /* Приблизний розмір лого з фото */
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Лабораторна робота №3</h1>
+    <h2>Створення простої сторінки</h2>
+
+    <div class="content-container">
+        
+        <div>
+            <span class="group-name">Група КН-204</span>
+            <ol>
+                <li>
+                    <span class="rating-header">Високий рейтинг</span>
+                    <ol>
+                        <li>Василів Василь</li>
+                        <li>Гавриленко Олена</li>
+                        <li>Петренко Максим</li>
+                    </ol>
+                </li>
+                <li>
+                    <span class="rating-header">Середній рейтинг</span>
+                    <ol>
+                        <li>Іванченко Світлана</li>
+                        <li>Коляда Сергій</li>
+                        <li>Лобода Микита</li>
+                    </ol>
+                </li>
+            </ol>
+        </div>
+
+        <div class="links-block">
+            <a href="#">Сайт кафедри САПР</a>
+            <a href="#">Сайт ІКНІ</a>
+            <a href="#">Сайт Львівської політехніки</a>
+        </div>
+
+    </div>
+
+    <div class="logo-container">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHPUDvci85IpfrBlVhzyrCAGCsCeedsU34PA&s" alt="Логотип Кафедра САПР">
+    </div>
+
+</body>
+</html>

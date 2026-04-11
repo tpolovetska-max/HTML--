@@ -1,0 +1,58 @@
+/* Загальні налаштування */
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    line-height: 1.4;
+    color: #000;
+}
+
+h1, h2 {
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+h1 { font-size: 24px; }
+h2 { font-size: 18px; margin-bottom: 20px; }
+
+/* Заголовок маршруту */
+.route-title {
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Логотип */
+.logo-container {
+    margin-bottom: 30px;
+}
+
+.main-logo {
+    width: 450px; /* Приблизний розмір як на скріншоті */
+    height: auto;
+    display: block;
+}
+
+/* СТВОРЕННЯ ТРЬОХ КОЛОНОК */
+.categories-wrapper {
+    display: flex;
+    justify-content: flex-start;
+    gap: 80px; /* Відстань між колонками */
+}
+
+.category-column h3 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Налаштування списків */
+.category-column ul {
+    list-style-type: disc; /* Маркери-крапки */
+    padding-left: 20px;
+    margin: 0;
+}
+
+.category-column li {
+    margin-bottom: 5px;
+    font-size: 14px;
+}
